@@ -33,7 +33,9 @@ The static gallery also works with any HTTP server rooted at `public/`. There is
 
 ## Visits
 
-The Pages function at `/api/visits` requests a shared public count from [Count API](https://countapi.mileshilliard.com/). It sends a fixed counter name and no visitor identifiers from the application. The browser keeps the result for the tab session. The number is approximate and can include repeat visits. Outside the production domain or when the service is unavailable, **Your visits** shows a local browser count.
+Each page load or reload adds one visit. The gallery reads the shared total every 30 seconds while visible and when you return to the tab. These checks and browsing individual GIFs add no visits. The total includes repeat visitors.
+
+The Pages function at `/api/visits` sends a fixed counter name to [Count API](https://countapi.mileshilliard.com/) without forwarding visitor identifiers. Outside the production domain or when the service is unavailable on load, **Your visits** shows a local browser count.
 
 ## Deployment
 

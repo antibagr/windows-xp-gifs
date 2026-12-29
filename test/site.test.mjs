@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
-import { onRequestPost } from '../functions/api/visits.js'
+import { onRequestGet, onRequestPost } from '../functions/api/visits.js'
 
 const catalog = JSON.parse(readFileSync('public/gallery.json', 'utf8'))
 const manifest = readFileSync('public/sources.csv', 'utf8')
@@ -41,6 +41,28 @@ test('counter refuses foreign origins and strips visitor data', async t => {
   assert.deepEqual(await (await onRequestPost({ request: request(origin) })).json(), { visits:42 })
   mock.mock.mockImplementation(async () => Response.json({value:'unavailable'}))
   assert.equal((await onRequestPost({ request:request(origin) })).status, 503)
+})
+
+test('page loads count once and live refreshes only read the shared total', async t => {
+  const origin = 'https://xp.rudiemeant.com'
+  const url = origin + '/api/visits'
+  let total = 9
+  const upstream = t.mock.method(globalThis, 'fetch', async url => {
+    if (url.includes('/hit/')) total++
+    else assert.ok(url.includes('/get/'))
+    return Response.json({ value: total })
+  })
+  const load = () => onRequestPost({ request: new Request(url, { method:'POST', headers:{ Origin:origin } }) })
+  const refresh = () => onRequestGet({ request: new Request(url) })
+  assert.equal((await onRequestGet({ request: new Request('https://example.org/api/visits') })).status, 403)
+  assert.equal(upstream.mock.callCount(), 0)
+  assert.deepEqual(await (await load()).json(), { visits:10 })
+  total = 15
+  const current = await refresh()
+  assert.equal(current.headers.get('Cache-Control'), 'no-store')
+  assert.deepEqual(await current.json(), { visits:15 })
+  assert.deepEqual(await (await load()).json(), { visits:16 })
+  assert.equal(upstream.mock.callCount(), 3)
 })
 
 test('only gallery assets are in the upload folder', () => {

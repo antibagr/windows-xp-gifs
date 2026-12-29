@@ -192,25 +192,39 @@ async function copyGif() {
 }
 
 async function countVisit() {
-  let visits
-  try { visits = sessionStorage.getItem('xp-visits') } catch {}
-  try {
-    if (!visits) {
-      const response = await fetch('/api/visits', { method: 'POST', credentials: 'omit' })
+  const title = $('visits').title
+  let pending = false
+  async function update(method) {
+    if (pending) return
+    pending = true
+    let visits
+    try {
+      const response = await fetch('/api/visits', { method, credentials: 'omit', cache: 'no-store' })
       if (!response.ok) throw new Error('Counter unavailable')
       visits = (await response.json()).visits
       if (!Number.isSafeInteger(visits) || visits <= 0) throw new Error('Invalid count')
-      try { sessionStorage.setItem('xp-visits', String(visits)) } catch {}
+      $('visitLabel').textContent = 'Visits'
+      $('visits').title = title
+    } catch {
+      if (method === 'GET') return
+      $('visitLabel').textContent = 'Your visits'
+      $('visits').title = 'Local count in this browser while the public counter is unavailable'
+      try {
+        visits = Number(localStorage.getItem('local-visits')) + 1
+        localStorage.setItem('local-visits', visits)
+      } catch { visits = 1 }
+    } finally {
+      pending = false
     }
-  } catch {
-    $('visitLabel').textContent = 'Your visits'
-    $('visits').title = 'Local count in this browser while the public counter is unavailable'
-    try {
-      visits = Number(localStorage.getItem('local-visits')) + 1
-      localStorage.setItem('local-visits', visits)
-    } catch { visits = 1 }
+    $('digits').textContent = String(visits).padStart(7, '0')
   }
-  $('digits').textContent = String(visits).padStart(7, '0')
+
+  await update('POST')
+  function refresh() {
+    if (!document.hidden) update('GET')
+  }
+  document.addEventListener('visibilitychange', refresh)
+  setInterval(refresh, 30_000)
 }
 
 async function start() {
