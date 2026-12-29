@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <title>Windows XP GIFs</title>
+ <meta name="description" content="Browse 619 animated GIFs from the family computer. Desktop buddies, dancing skeletons, spinning smileys and other early web classics.">
+ <meta property="og:title" content="Windows XP GIFs">
+ <meta property="og:description" content="An animated trip back to the family computer.">
+ <meta property="og:image" content="https://xp.rudiemeant.com/gifs/apple-tree-eating-its-own-kind.gif">
+ <link rel="icon" href="/disc.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="/style.css">
+ <link rel="preload" href="/gallery.json" as="fetch" crossorigin>
+ <script type="module" src="/gallery.js"></script>
+</head>
+<body>
+<header>
+ <div class="bar"><img src="/disc.svg" class="disc" width="24" height="24" alt="">Windows XP GIFs
+  <small id="count"></small><a class="maker" href="https://rudiemeant.com/">Made by rudiemeant</a>
+ </div>
+ <div class="tools">
+  <select id="mobile" aria-label="Collection"></select>
+  <label for="search">Search</label><input id="search" type="search" placeholder="Clippy, Merlin, dancing skeleton…" aria-label="Search this collection">
+  <button id="lucky" disabled>I'm Feeling Lucky</button>
+  <button id="motion" disabled>Pause GIFs</button>
+  <select id="paper" aria-label="Preview background">
+   <option value="#fff">White background</option>
+   <option value="#222f46">Dark background</option>
+   <option value="repeating-conic-gradient(#e5e9ed 0 25%,#fff 0 50%) 0/18px 18px">Checkerboard</option>
+  </select>
+  <a class="btn" href="/sources.csv" download>Sources</a>
+ </div>
+</header>
+<main>
+ <aside>
+  <section id="sets"><h2>Collections</h2></section>
+  <section id="period"><h2>File history</h2></section>
+  <section id="folders"><h2>Folders</h2></section>
+  <p>Open a GIF for its story. Use the arrow keys to browse and Esc to close.</p>
+  <p>Period sources include disc files and GeoCities captures through 2009.</p>
+ </aside>
+ <article>
+  <div class="heading">
+   <div><h1 id="heading">All GIFs</h1><div class="sub" id="status" aria-live="polite">Reading disc…</div></div>
+   <nav id="pages" aria-label="Pages" hidden><button class="prev">‹ Back</button><span class="page"></span><button class="next">Next ›</button></nav>
+  </div>
+  <div id="grid"></div><p id="empty" hidden>No GIFs found. Try a shorter search or switch to All GIFs.</p>
+  <nav id="end" aria-label="More pages" hidden></nav>
+  <noscript>This gallery needs JavaScript. You can still download the source list above.</noscript>
+ </article>
+</main>
+<footer>
+ <span id="visits" title="Visits per browser tab, including repeat visitors"><span id="visitLabel">Visits</span> <output id="digits">·······</output></span>
+ <a href="https://github.com/antibagr/windows-xp-gifs">GitHub</a>
+ <a href="/sources.csv" download>Sources</a>
+ <button id="badge" aria-label="Get an 88 by 31 button for your website"><img src="/badge.svg" alt="Windows XP GIFs" width="88" height="31"></button>
+</footer>
+<dialog id="viewer" aria-labelledby="title">
+ <div class="bar"><span id="title"></span><button id="close" class="close" aria-label="Close">×</button></div>
+ <div id="large"></div>
+ <div id="detail"><span id="info"></span><span id="history"></span><a id="source" target="_blank" rel="noopener noreferrer"></a> <a id="moment" target="_blank" rel="noopener noreferrer"></a></div>
+ <div class="actions">
+  <button id="before" aria-label="Previous GIF">‹</button><button id="after" aria-label="Next GIF">›</button>
+  <button id="toggleGif">Pause</button><button id="copy">Copy GIF</button><button id="share">Copy link</button><a id="save" class="btn" download>Download</a>
+ </div>
+ <div class="feedback" role="status"></div>
+</dialog>
+<dialog id="embed" aria-labelledby="embedTitle">
+ <div class="bar"><span id="embedTitle">Link to Windows XP GIFs</span><button class="close" aria-label="Close">×</button></div>
+ <div class="embedBody">
+  <p>Put this 88 × 31 button on your homepage.</p>
+  <img src="/badge.svg" width="88" height="31" alt="Windows XP GIFs">
+  <textarea id="code" readonly rows="4" aria-label="HTML for your website">&lt;a href="https://xp.rudiemeant.com/"&gt;&lt;img src="https://xp.rudiemeant.com/badge.svg" width="88" height="31" alt="Windows XP GIFs"&gt;&lt;/a&gt;</textarea>
+  <button id="copyCode">Copy HTML</button> <a class="btn" href="/badge.svg" download>Save button</a>
+ </div>
+ <div class="feedback" role="status"></div>
+</dialog>
+</body>
+</html>

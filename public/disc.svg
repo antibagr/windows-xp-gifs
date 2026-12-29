@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Compact disc" shape-rendering="crispEdges">
+ <title>Compact disc</title>
+ <path fill="#0b2963" fill-rule="evenodd" d="M12 1h8v1h3v1h2v1h1v1h1v1h1v1h1v2h1v3h1v8h-1v3h-1v2h-1v1h-1v1h-1v1h-1v1h-2v1h-3v1h-8v-1H9v-1H7v-1H6v-1H5v-1H4v-1H3v-2H2v-3H1v-8h1V9h1V7h1V6h1V5h1V4h1V3h2V2h3zM15 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+ <path fill="#97b4ef" fill-rule="evenodd" d="M12 2h8v1h3v1h2v1h1v1h1v1h1v2h1v3h1v8h-1v3h-1v2h-1v1h-1v1h-1v1h-2v1h-3v1h-8v-1H9v-1H7v-1H6v-1H5v-1H4v-2H3v-3H2v-8h1V9h1V7h1V6h1V5h1V4h2V3h3zM15 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+ <path fill="#e4edff" d="M12 2h8v1h2v1h2v1h2v2h1v3h-2v1h-2v1h-4v1h-7v2H3v-4h1V8h1V6h1V5h2V4h2V3h2zM12 19h8v-1h3v-1h6v3h-1v3h-1v2h-2v2h-2v1h-3v1h-8v-1H9v-1H7v-2H6v-3h2v-1h2v-1h2z"/>
+ <path fill="#66ade7" d="M7 5h3v2h1v2h1v2h1v2h-3v-1H8v-1H5v-1H4V8h1V7h1V6h1zM20 18h2v1h3v1h3v3h-1v2h-2v2h-2v-3h-1v-2h-1v-1h-1z"/>
+ <path fill="#83f5ce" d="M7 5h2v2h2v2h1v2h1v2h-2v-2H9v-1H7V9H5V7h1V6h1zM19 19h2v1h2v1h2v1h2v2h-1v2h-2v1h-1v-2h-1v-2h-1v-2h-2z"/>
+ <path fill="#ffdf6a" d="M5 8h2v1h2v1h2v1h1v1h-2v-1H7v-1H5zM20 20h2v1h2v1h3v1h-1v1h-2v-1h-2v-1h-1v-1h-1z"/>
+ <path fill="#f69cdb" d="M23 5h2v1h1v1h1v2h-2v1h-2v1h-2v1h-2v-2h1V9h1V8h1V7h1zM5 23h2v-1h2v-1h2v-1h2v2h-1v1h-1v1h-1v1H9v2H7v-1H6v-1H5z"/>
+ <path fill="#b994f5" d="M26 9h2v2h-3v1h-3v1h-3v-1h2v-1h2v-1h3zM4 21h3v-1h3v-1h3v1h-2v1H9v1H7v1H4z"/>
+ <path fill="#fff" d="M13 2h6v1h-6zM9 3h4v1H9zM7 4h2v1H7zM6 5h1v1H6zM5 6h1v1H5zM4 7h1v2H4zM3 9h1v3H3zM2 12h1v7H2zM12 4h3v6h-1V8h-1V6h-1zM17 22h1v2h1v2h1v2h-3zM21 11h2v-1h2V9h2v1h-1v1h-3v1h-2zM6 24h1v1H6z"/>
+ <path fill="#507ac7" d="M29 16h1v4h-1v3h-1v2h-1v1h-1v1h-1v1h-2v1h-3v1h-8v-1h8v-1h3v-1h2v-1h1v-1h1v-2h1v-3h1z"/>
+ <path fill="#4f74b5" fill-rule="evenodd" d="M14 10h4v1h2v1h1v2h1v4h-1v2h-1v1h-2v1h-4v-1h-2v-1h-1v-2h-1v-4h1v-2h1v-1h2zM15 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+ <path fill="#d5e4f9" fill-rule="evenodd" d="M14 11h4v1h2v2h1v4h-1v2h-2v1h-4v-1h-2v-2h-1v-4h1v-2h2zM15 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+ <path fill="#193e76" fill-rule="evenodd" d="M15 13h2v1h1v1h1v2h-1v1h-1v1h-2v-1h-1v-1h-1v-2h1v-1h1zM15 14h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+ <path fill="white" d="M24 2h1v3h1v1h3v1h-3v1h-1v3h-1V8h-1V7h-3V6h3V5h1zM7 18h1v2h2v1H8v2H7v-2H5v-1h2zM14 11h4v1h-4zM12 12h2v1h-1v1h-1z"/>
+</svg>
